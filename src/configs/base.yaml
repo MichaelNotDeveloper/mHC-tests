@@ -1,0 +1,19 @@
+seed: 17
+device: auto
+project_root: .
+output_root: outputs
+
+experiment:
+  name: modular_addition
+  notes: ""
+
+wandb:
+  enabled: true
+  project: mHC-tests
+  entity: null
+  mode: online
+  tags: [modular-addition]
+  log_interval: 25
+  eval_interval: 250
+  matrix_log_interval: 250
+

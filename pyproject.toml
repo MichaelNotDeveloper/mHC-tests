@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "modular-hc"
+version = "0.1.0"
+description = "PreNorm and Hyper-Connections baselines for modular addition with rich diagnostics."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "matplotlib>=3.8",
+  "numpy>=1.26",
+  "omegaconf>=2.3",
+  "pyyaml>=6.0",
+  "torch>=2.2",
+  "tqdm>=4.66",
+  "wandb>=0.18",
+]
+
+[project.optional-dependencies]
+notebooks = [
+  "ipykernel>=6.29",
+  "jupyter>=1.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+

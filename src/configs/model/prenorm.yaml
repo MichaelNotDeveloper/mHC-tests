@@ -1,0 +1,13 @@
+model:
+  name: prenorm_transformer
+  vocab_size: null
+  num_classes: null
+  d_model: 256
+  num_layers: 8
+  num_heads: 8
+  mlp_ratio: 4.0
+  dropout: 0.0
+  attention_dropout: 0.0
+  max_seq_len: 5
+  activation_checkpointing: false
+

@@ -1,0 +1,11 @@
+base_config: src/configs/base.yaml
+data_config: src/configs/data/modular_addition.yaml
+trainer_config: src/configs/trainer/default.yaml
+model_config: src/configs/model/manifold_hyper_connections.yaml
+
+experiment:
+  name: manifold_hyper_connections_modular_addition
+  notes: "mHC baseline with Sinkhorn-projected H_res on modular addition."
+
+wandb:
+  tags: [modular-addition, mhc, sinkhorn]

@@ -1,0 +1,13 @@
+data:
+  task_name: modular_addition
+  modulus: 97
+  train_size: 50000
+  val_size: 5000
+  test_size: 5000
+  batch_size: 512
+  eval_batch_size: 1024
+  num_workers: 0
+  pin_memory: true
+  persistent_workers: false
+  prefetch_factor: 2
+  seq_length: 5

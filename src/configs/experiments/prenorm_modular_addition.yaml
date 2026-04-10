@@ -1,0 +1,12 @@
+base_config: src/configs/base.yaml
+data_config: src/configs/data/modular_addition.yaml
+trainer_config: src/configs/trainer/default.yaml
+model_config: src/configs/model/prenorm.yaml
+
+experiment:
+  name: prenorm_modular_addition
+  notes: "PreNorm baseline on modular addition."
+
+wandb:
+  tags: [modular-addition, prenorm]
+
